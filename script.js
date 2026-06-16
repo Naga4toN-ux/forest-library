@@ -148,6 +148,8 @@ function nextQuestion(choice) {
     answers.push(choice);
     currentQuestion++;
 
+    if (document.activeElement) { document.activeElement.blur(); }
+
     if (currentQuestion < questions.length) {
         showQuestion();
     } else {
