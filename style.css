@@ -1,0 +1,104 @@
+body {
+    background: linear-gradient(
+        to bottom,
+        #0b3d2e,
+        #163d2f,
+        #2f5233
+    );
+    color: #f5f5dc;
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+    text-align: center;
+    min-height: 100vh;
+    padding: 50px 20px;
+    margin: 0;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #f8e9a1;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 8px black;
+}
+
+p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* アンティークペーパー風のボタン */
+button {
+    display: block;
+    width: 80%;
+    max-width: 400px;
+    margin: 15px auto;
+    padding: 15px 25px;
+    background: #f4efe2; 
+    color: #3e2723; 
+    border: 1px solid #8d6e63; 
+    border-radius: 12px;
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: all 0.3s ease; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15); 
+}
+
+/* ボタンにマウスを乗せたときの変化 */
+button:hover {
+    background: #8b5a2b; 
+    color: white;
+    border-color: #8b5a2b;
+    transform: translateY(-3px) scale(1.02); 
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3); 
+}
+
+/* ボタンを押した瞬間 */
+button:active {
+    transform: translateY(1px) scale(0.98);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+#question {
+    margin-top: 30px;
+    padding: 30px;
+    background: rgba(0,0,0,0.35);
+    border-radius: 15px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+/* 結果画面のしおり風リスト */
+#question ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 20px;
+    text-align: left;
+}
+
+#question li {
+    background: rgba(255, 255, 255, 0.1);
+    margin: 10px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border-left: 4px solid #f8e9a1;
+    font-size: 1.1rem;
+}
+
+/* イラストエリアのアニメーション */
+#library-icon {
+    margin: 20px auto;
+    filter: drop-shadow(0 0 15px rgba(248, 233, 161, 0.5));
+    animation: pulse 3s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); filter: drop-shadow(0 0 15px rgba(248, 233, 161, 0.4)); }
+    50% { transform: scale(1.05); filter: drop-shadow(0 0 25px rgba(248, 233, 161, 0.8)); }
+    100% { transform: scale(1); filter: drop-shadow(0 0 15px rgba(248, 233, 161, 0.4)); }
+}

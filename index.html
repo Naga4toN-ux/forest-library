@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>フォレスト・アーカイブ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>フォレスト・アーカイブ</h1>
+
+    <!-- 幻想的に動く木と本のイラスト -->
+    <div id="library-icon">
+        <svg viewBox="0 0 100 100" width="120" height="120">
+            <path d="M50 15 L25 55 L40 55 L30 80 L70 80 L60 55 L75 55 Z" fill="#2e7d32" />
+            <rect x="46" y="80" width="8" height="12" fill="#5d4037" />
+            <path d="M20 75 Q35 70 50 78 Q65 70 80 75 L80 60 Q65 55 50 63 Q35 55 20 60 Z" fill="#f8e9a1" stroke="#3e2723" stroke-width="1" />
+            <line x1="50" y1="63" x2="50" y2="78" stroke="#3e2723" stroke-width="1" />
+        </svg>
+    </div>
+
+    <!-- メッセージを表示するメインエリア -->
+    <div id="question">
+        ようこそ、迷い人の旅人よ。<br>
+        ここは世界のあらゆる記憶が集まる「フォレスト・アーカイブ」。<br>
+        いくつかの問いに答え、お前の心に今もっとも必要な書物を見つけ出すのだ。
+    </div>
+
+    <!-- ボタンを配置する専用エリア -->
+    <div id="choices">
+        <button onclick="startQuestion()" style="background: #f8e9a1; color: #3e2723; font-size: 1.3rem;">扉を開ける（診断を始める）</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
